@@ -1,13 +1,9 @@
 import React from 'react'
-import Header from '@/components/Header'
-import Footer from '@/components/Footer'
 import ContactForm from '@/components/ContactForm'
 
 export default function Contact() {
   return (
-    <>
-      
-      
+    <main>
       {/* Subheader */}
       <section id="subheader">
         <div className="container-fluid m-5-hor">
@@ -19,7 +15,7 @@ export default function Contact() {
           </div>
         </div>
       </section>
-      
+
       <div className="contact-shell">
         <div className="container-fluid m-5-hor">
           <div className="contact-grid">
@@ -41,8 +37,6 @@ export default function Contact() {
           </div>
         </div>
       </div>
-      
-      <Footer />
-    </>
+    </main>
   )
 }
